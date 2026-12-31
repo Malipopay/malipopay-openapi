@@ -1300,7 +1300,7 @@ components:
         project:
           type: string
           description: Project ID this customer belongs to
-          example: "63db68a6c5f3e7682e23c2ca"
+          example: "EXAMPLE_PROJECT_ID"
         deleted:
           type: boolean
           example: false
@@ -1385,7 +1385,7 @@ components:
           example: "Payment due within 30 days"
         project:
           type: string
-          example: "63db68a6c5f3e7682e23c2ca"
+          example: "EXAMPLE_PROJECT_ID"
         deleted:
           type: boolean
           example: false
@@ -1475,7 +1475,7 @@ components:
           example: true
         project:
           type: string
-          example: "63db68a6c5f3e7682e23c2ca"
+          example: "EXAMPLE_PROJECT_ID"
         deleted:
           type: boolean
           example: false
